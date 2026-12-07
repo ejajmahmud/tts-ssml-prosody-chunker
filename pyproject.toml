@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tts-ssml-prosody-chunker"
+version = "0.1.0"
+description = "Streams LLM text deltas into natural sentence-boundary TTS chunks with low-TTFA first-chunk flushing, SSML escaping, and code-block, URL, and abbreviation protection"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+tts-ssml-prosody-chunker = "tts_ssml_prosody_chunker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tts_ssml_prosody_chunker*"]
